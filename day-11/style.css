@@ -1,0 +1,31 @@
+
+body{
+    color: purple;
+    font-family: Arial;
+    border: 1px solid black;
+}
+
+.box{
+    font-family:'Times New Roman';
+}
+
+h1{
+    color: blue;
+}
+
+.heading{
+    color: green;
+}
+
+#title{
+    color: red;
+}
+
+/*
+Specificity
+body (0,0,0,1)
+.box (0,0,1,0)
+h1 (0,0,0,1)
+.heading (0,0,1,0)
+#title (0,1,0,0)
+*/
