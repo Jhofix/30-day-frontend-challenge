@@ -10,3 +10,5 @@ TS Academy Software Development Training
 |Day5|[https://jhofix.github.io/30-day-frontend-challenge/day-05](https://jhofix.github.io/30-day-frontend-challenge/day-05)|
 |Day6|[https://jhofix.github.io/30-day-frontend-challenge/day-06](https://jhofix.github.io/30-day-frontend-challenge/day-06)|
 |Day7|[https://jhofix.github.io/30-day-frontend-challenge/day-07](https://jhofix.github.io/30-day-frontend-challenge/day-07)|
+|Day8|[https://jhofix.github.io/30-day-frontend-challenge/day-08](https://jhofix.github.io/30-day-frontend-challenge/day-08)|
+|Day10|[https://jhofix.github.io/30-day-frontend-challenge/day-10](https://jhofix.github.io/30-day-frontend-challenge/day-10)|
