@@ -1,0 +1,45 @@
+body{
+    background-color: #f4f7fb;
+    color: #383838;
+    font-family: "Fira Sans", sans-serif;
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.6;
+    text-align: start;
+}
+
+h1{
+    text-align: center;
+}
+
+h1, h2, h3, h4, h5, h6{
+    color: #0b2a6b;
+    font-family: "freeman", sans-serif;
+    letter-spacing: .5px;
+    text-transform: capitalize;
+}
+
+#main-title{
+    text-transform: uppercase;
+}
+
+nav a{
+    text-decoration: none;
+}
+
+section{
+    background-color: #c9fff8;
+}
+
+.hero{
+    background-image: url(https://raw.githubusercontent.com/Jhofix/cv-website/main/images/joshInPpeWide.png);
+    background-color: #c9fff8;
+    background-size: cover;
+    background-position: left top;
+    height: 300px;
+}
+
+.heroCaption{
+    background: linear-gradient(rgba(255,255,255,0.6));
+    padding-left: 10px;
+}
